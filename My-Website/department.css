@@ -1,0 +1,144 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+/* Header / Navbar */
+.site-header {
+  background: #004a8f;
+  color: #fff;
+  padding: 10px 0;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo-img {
+  height: 60px;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+}
+.main-nav ul li {
+  margin-left: 20px;
+}
+.main-nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 12px;
+  font-weight: bold;
+}
+.main-nav ul li a.active,
+.main-nav ul li a:hover {
+  background: #003366;
+  border-radius: 4px;
+}
+
+/* Hero / Banner */
+.dept-hero {
+  position: relative;
+  height: 300px;
+  background: url('ece-banner.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.hero-overlay {
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.5);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+.hero-content h1 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+.hero-content p {
+  font-size: 20px;
+}
+
+/* Sections (Overview, Programmes, Labs, Outcomes, Contact) */
+section {
+  background: #f9f9f9;
+}
+.dept-overview,
+.programmes,
+.labs,
+.outcomes,
+.contact-dept {
+  padding: 60px 0;
+}
+.dept-overview h2,
+.vision-mission h3,
+.programmes h2,
+.labs h2,
+.outcomes h2,
+.contact-dept h2 {
+  color: #004a8f;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+.dept-overview p,
+.vision-mission p,
+.programmes li,
+.labs li,
+.outcomes li,
+.contact-dept p {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* Vision & Mission */
+.vision-mission .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.vm-block {
+  flex: 1 1 45%;
+}
+.vm-block ul {
+  list-style: disc inside;
+  margin-top: 10px;
+}
+
+/* Lists */
+.prog-list,
+.lab-list,
+.outcome-list {
+  list-style: disc inside;
+  margin-left: 20px;
+}
+
+/* Footer */
+.site-footer {
+  background: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 20px 0;
+}
+.footer-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}

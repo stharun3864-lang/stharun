@@ -1,0 +1,127 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 0;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* HEADER / NAVIGATION */
+.site-header {
+  background-color: #004a8f;
+  color: white;
+  padding: 10px 0;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo-img {
+  height: 60px;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.main-nav ul li a {
+  color: white;
+  padding: 6px 12px;
+  font-weight: bold;
+}
+.main-nav ul li a.active,
+.main-nav ul li a:hover {
+  background: #003366;
+  border-radius: 4px;
+}
+
+/* HERO / BANNER */
+.infra-hero {
+  position: relative;
+  height: 300px;
+  background: url('infrastructure-banner.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+.hero-overlay {
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.5);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 0 20px;
+}
+.hero-content h1 {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+.hero-content p {
+  font-size: 20px;
+}
+
+/* INFRASTRUCTURE CONTENT BLOCKS */
+.infra-content .infra-block {
+  margin-bottom: 40px;
+}
+.infra-content h2 {
+  color: #004a8f;
+  margin-bottom: 15px;
+  font-size: 26px;
+}
+.infra-content p {
+  font-size: 16px;
+  text-align: justify;
+}
+
+/* GALLERY / IMAGES */
+.infra-gallery {
+  padding: 40px 0;
+  background: #f9f9f9;
+}
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+.gallery-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+/* FOOTER */
+.site-footer {
+  background: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 20px 0;
+}
+.footer-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}

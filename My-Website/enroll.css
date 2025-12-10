@@ -1,0 +1,155 @@
+/* Reset / base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 0;
+}
+
+/* Header / Navbar */
+.site-header {
+  background: #0056a6;
+  color: #fff;
+  padding: 15px 0;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo img {
+  height: 80px;
+  margin-right: 15px;
+}
+.college-name h1 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+.college-name p {
+  font-size: 14px;
+  font-weight: normal;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+}
+.main-nav ul li {
+  margin: 0 12px;
+}
+.main-nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.main-nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Admission Enquiry Section */
+.admission-enquiry {
+  background: #fff;
+  padding: 40px 0;
+}
+.admission-enquiry h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #0056a6;
+}
+form {
+  max-width: 600px;
+  margin: auto;
+}
+.form-row {
+  margin-bottom: 20px;
+}
+.form-row label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+.form-row input,
+.form-row textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 16px;
+}
+.form-row button {
+  background: #0056a6;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.form-row button:hover {
+  background: #003f7f;
+}
+
+/* Contact Info */
+.contact-info {
+  max-width: 600px;
+  margin: 40px auto 0 auto;
+  background: #f1f1f1;
+  padding: 20px;
+  border-radius: 5px;
+}
+.contact-info h3 {
+  margin-bottom: 15px;
+  color: #0056a6;
+}
+.contact-info p {
+  margin-bottom: 8px;
+}
+.contact-info a {
+  color: #0056a6;
+  text-decoration: none;
+}
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  background: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
+.site-footer p {
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .main-nav ul {
+    flex-direction: column;
+    margin-top: 15px;
+  }
+  .main-nav ul li {
+    margin: 8px 0;
+  }
+}
